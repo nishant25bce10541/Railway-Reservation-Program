@@ -1,4 +1,4 @@
-# Project Statement: Railway Reservation System (RRS)
+# Project Statement: Railway Reservation Program (RRP)
 
 ## Problem Statement
 
@@ -6,7 +6,7 @@ In today's fast-paced world, efficient railway ticket booking and management are
 
 ## Scope of the Project
 
-The Railway Reservation System (RRS) is a Python-based console application focused on core ticket management operations: booking, viewing, status checking, and cancellation. It integrates with a MySQL database for data storage and retrieval, ensuring persistence across sessions. The scope includes support for predefined stations, trains, classes, and food options in an Indian railway context, with features like input validation, cost calculation (including GST), and PNR generation. Out of scope are advanced elements such as real-time availability checks, payment integration, web/mobile UI, multi-user concurrency, or integration with external APIs (e.g., actual railway schedules). The project serves as a foundational prototype, extensible for future enhancements like graphical interfaces or cloud deployment.
+The Railway Reservation Program (RRP) is a Python-based console application focused on core ticket management operations: booking, viewing, status checking, and cancellation. It integrates with a MySQL database for data storage and retrieval, ensuring persistence across sessions. The scope includes support for predefined stations, trains, classes, and food options in an Indian railway context, with features like input validation, cost calculation (including GST), and PNR generation. Out of scope are advanced elements such as real-time availability checks, payment integration, web/mobile UI, multi-user concurrency, or integration with external APIs (e.g., actual railway schedules). The project serves as a foundational prototype, extensible for future enhancements like graphical interfaces or cloud deployment.
 
 ## Target Users
 
