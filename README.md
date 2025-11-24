@@ -1,9 +1,9 @@
-# RAILWAY-RESERVATION-SYSTEM
-# Railway Reservation System (RRS)
+# RAILWAY-RESERVATION-PROGRAM
+# Railway Reservation Program (RRP)
 
 ## Overview
 
-The Railway Reservation System (RRS) is a console-based Python application designed to simulate a simple railway ticket booking platform. It allows users to book tickets, view reservations, check PNR status, and cancel bookings. The system stores all data in a MySQL database for persistence and includes features like seat selection, cost calculation (including GST), and basic validation for user inputs. This project demonstrates a full CRUD (Create, Read, Update, Delete) application in a real-world scenario, focusing on ease of use and security (e.g., username verification for cancellations).
+The Railway Reservation Program (RRP) is a console-based Python application designed to simulate a simple railway ticket booking platform. It allows users to book tickets, view reservations, check PNR status, and cancel bookings. The system stores all data in a MySQL database for persistence and includes features like seat selection, cost calculation (including GST), and basic validation for user inputs. This project demonstrates a full CRUD (Create, Read, Update, Delete) application in a real-world scenario, focusing on ease of use and security (e.g., username verification for cancellations).
 
 The program is built to handle bookings for 20 major Indian stations, 7 train options, multiple classes, and food preferences, making it a comprehensive tool for managing train reservations.
 
@@ -44,19 +44,19 @@ The program is built to handle bookings for 20 major Indian stations, 7 train op
    - Update the MySQL credentials in the code:
      - In `create_database()`: Change `password="passwd"` to your MySQL root password.
      - In `connect_to_db()`: Change `password="Database"` to your MySQL root password.
-   - The script will automatically create the database `RailwayReservationSystem` and table `RESERVATIONS` on first run.
+   - The script will automatically create the database `RailwayReservationProgram` and table `RESERVATIONS` on first run.
 
 4. **Run the Project**:
-   - Save the code as `rrs_code.py`.
+   - Save the code as `RRP.py`.
    - In the terminal, navigate to the file's directory and run:  
      ```
-     python rrs_code.py
+     python RRP.py
      ```
    - The main menu will appear. Follow on-screen prompts to interact.
 
 5. **Troubleshooting**:
    - If connection fails, verify MySQL is running and credentials match.
-   - Ensure the database name `RailwayReservationSystem` is not manually altered.
+   - Ensure the database name `RailwayReservationProgram` is not manually altered.
 
 ## Instructions for Testing
 
@@ -90,7 +90,7 @@ The program is built to handle bookings for 20 major Indian stations, 7 train op
 6. **Verification**:
    - Use MySQL Workbench or command line (`mysql -u root -p`) to query:  
      ```
-     USE RailwayReservationSystem;
+     USE RailwayReservationProgram;
      SELECT * FROM RESERVATIONS;
      ```
    - Ensure data persists across runs.
